@@ -618,7 +618,7 @@ SLOW_CHANNELS = {
  },
 "cantho1": {
   "url": [ 
-("https://tv.canthotv.vn:8443/abr/ct1/v0/playlist.m3u8","http://canthotv.vn","No), 
+("https://tv.canthotv.vn:8443/abr/ct1/v0/playlist.m3u8","http://canthotv.vn","No"), 
 
 ("https://live.canthotv.vn/live/tv/chunklist_w573873917.m3u8", "https://canthotv.vn", "No"),
 ("https://tv.canthotv.vn/live/tv/chunklist_w287130076.m3u8", "https://canthotv.vn", "No"),
@@ -645,7 +645,7 @@ SLOW_CHANNELS = {
  },
 "cantho2": {
   "url": [ 
-("https://tv.canthotv.vn:8443/abr/ct2/v0/playlist.m3u8","http://canthotv.vn","No), 
+("https://tv.canthotv.vn:8443/abr/ct2/v0/playlist.m3u8","http://canthotv.vn","No"), 
 
 ("https://live.canthotv.vn/cs2/live.stream/chunklist_w2034722889.m3u8", "https://canthotv.vn", "No"),
 ("https://tv.canthotv.vn/cs2/live.stream/chunklist_w885575688.m3u8", "https://canthotv.vn", "No"),
@@ -662,7 +662,7 @@ SLOW_CHANNELS = {
  },
 "cantho3": {
   "url": [ 
-("https://tv.canthotv.vn:8443/abr/ct3/v0/playlist.m3u8","http://canthotv.vn","No), 
+("https://tv.canthotv.vn:8443/abr/ct3/v0/playlist.m3u8","http://canthotv.vn","No"), 
 ("https://live.canthotv.vn/cs3/tv/chunklist_w2101974776.m3u8", "https://canthotv.vn", "No"),
 ("https://tv.canthotv.vn/cs3/tv/chunklist_w1673355856.m3u8", "https://canthotv.vn", "No"),
 ("http://s1.canthotv.vn:8443/abr/ct3/v0/playlist.m3u8", "http://canthotv.vn", "No"),
