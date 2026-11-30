@@ -435,6 +435,8 @@ SLOW_CHANNELS = {
  },
   "qpvn": {
   "url": [ 
+("http://luuchieu.truyenhinhso.vn/media/live/9F7A34862D75E49111D3A5BE/index.m3u8", "http://truyenhinhso.vn", "No"),
+
 ("http://livesct.vtvprime.vn/Live_DASHDRM1/QPTV/manifest.mpd", "https://vtvprime.vn", "No"),
 
 ("http://cmcdp3.vtvdigital.vn/hls/QPTV/03.m3u8", "http://vtvdigital.vn", "No"),
@@ -477,8 +479,6 @@ SLOW_CHANNELS = {
 ("http://125hvt.ddns.net:21585/quocphong/playlist.m3u8", "https://ddns.net", "No"),
 
 ("http://1011154949.vnns.net/CDN-FPT02/QPTV-SD-720p/chunks.m3u8", "http://htvc.com.vn", "No"),
-
-("http://luuchieu.truyenhinhso.vn/media/live/9F7A34862D75E49111D3A5BE/index.m3u8", "http://truyenhinhso.vn", "No"),
 
 ("http://tv.vietanhtv.top/vieon/vieon.php?id=qpvn-hd", "https://vieon.vn", "Getlink"),
   ],
