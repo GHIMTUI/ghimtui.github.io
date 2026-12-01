@@ -387,7 +387,6 @@ SLOW_CHANNELS = {
 ("http://cdnet-cdn-02.onsports.vn/hls/ANNINHTV/03.m3u8", "http://onsports", "No"),
 
 ("http://vtvgoliveapp1-aws-plus-tn.vtvdigital.vn/aws-dp/antv_720p/chunks.m3u8", "https://vtvgo.vn", "No"),
-("http://cmcdp3.vtvdigital.vn/hls/ANNINHTV/04.m3u8", "http://vtvdigital.vn", "No"),
 ("http://vtvgolive-onevtv.vtvdigital.vn/mean/ANNINHTV/index.m3u8", "http://vtvdigital.vn", "No"),
 ("http://vtvgolive-onevtv.vtvdigital.vn/Live_DASHDRM1/ANNINHTV/index.m3u8", "http://vtvdigital.vn", "No"),
 ("http://vtvgolive-vtvcab.vtvdigital.vn/mean/ANNINHTV/index.m3u8", "http://vtvdigital.vn", "No"),
@@ -414,9 +413,6 @@ SLOW_CHANNELS = {
 ("http://livesctvng.vtvprime.vn/Live_DASHDRM1/ANNINHTV/index.m3u8", "http://vtvdigital.vn", "No"),
 ("http://livesctvng.vtvprime.vn/vtvcabvtvgo/ANNINHTV/index.m3u8", "http://vtvprime.vn", "No"),
 
-("http://67tz1gnwrvxic.cmccdn.net/hls/ANNINHTV/04.m3u8", "http://cmccdn.net", "No"),
-
-("http://n5uc9f51njliv.vcdn.cloud/hls/ANNINHTV/04.m3u8", "http://vcdn.cloud", "No"),
 ("http://jdvjn4e6mvliv.vcdn.cloud/mean/ANNINHTV/index.m3u8", "http://vtvdigital.vn", "No"),
 ("http://jdvjn4e6mvliv.vcdn.cloud/Live_DASHDRM1/ANNINHTV/index.m3u8", "http://vtvdigital.vn", "No"),
 ("http://jdvjn4e6mvliv.vcdn.cloud/vtvcabvtvgo/ANNINHTV/index.m3u8", "http://vcdn.cloud", "No"),
@@ -439,7 +435,6 @@ SLOW_CHANNELS = {
 
 ("http://livesct.vtvprime.vn/Live_DASHDRM1/QPTV/manifest.mpd", "https://vtvprime.vn", "No"),
 
-("http://cmcdp3.vtvdigital.vn/hls/QPTV/03.m3u8", "http://vtvdigital.vn", "No"),
 ("http://vtvgolive-onevtv.vtvdigital.vn/mean/QPTV/index.m3u8", "http://vtvdigital.vn", "No"),
 ("http://vtvgolive-onevtv.vtvdigital.vn/Live_DASHDRM1/QPTV/index.m3u8", "http://vtvdigital.vn", "No"),
 ("http://vtvgolive-vtvcab.vtvdigital.vn/mean/QPTV/index.m3u8", "http://vtvdigital.vn", "No"),
@@ -465,9 +460,6 @@ SLOW_CHANNELS = {
 ("http://livesctvng.vtvprime.vn/Live_DASHDRM1/QPTV/index.m3u8", "http://vtvdigital.vn", "No"),
 ("http://livesctvng.vtvprime.vn/vtvcabvtvgo/QPTV/index.m3u8", "http://vtvprime.vn", "No"),
 
-("http://67tz1gnwrvxic.cmccdn.net/hls/QPTV/03.m3u8", "http://cmccdn.net", "No"),
-
-("http://n5uc9f51njliv.vcdn.cloud/hls/QPTV/03.m3u8", "http://vcdn.cloud", "No"),
 ("http://jdvjn4e6mvliv.vcdn.cloud/mean/QPTV/index.m3u8", "http://vtvdigital.vn", "No"),
 ("http://jdvjn4e6mvliv.vcdn.cloud/Live_DASHDRM1/QPTV/index.m3u8", "http://vtvdigital.vn", "No"),
 ("http://jdvjn4e6mvliv.vcdn.cloud/vtvcabvtvgo/QPTV/index.m3u8", "http://vcdn.cloud", "No"),
@@ -678,8 +670,6 @@ SLOW_CHANNELS = {
  },
  "danang1": {
   "url": [
-("http://67tz1gnwrvxic.cmccdn.net/hls/DANANGTV/03.m3u8", "http://cmccdn.net", "No"),
-
 ("http://cdn.drt.vn/live/285b59a111d76974225a8e3004bfc31a509/playlist.m3u8", "https://mediatech.vn", "No"),
 
 ("http://cdn.thhp.vn/live/285b59a111d76974225a8e3004bfc31a509/playlist.m3u8", "https://thhp.vn", "No"),
@@ -705,8 +695,6 @@ SLOW_CHANNELS = {
 ("http://liveh12.vtvprime.vn/hls/DANANGTV/03.m3u8", "https://vtvprime.vn", "No"),
 ("http://liveh12byt.vtvprime.vn/hls/DANANGTV/03.m3u8", "https://vtvprime.vn", "No"),
 ("http://liveh12vng.vtvprime.vn/hls/DANANGTV/03.m3u8", "https://vtvprime.vn", "No"),
-
-("http://n5uc9f51njliv.vcdn.cloud/hls/DANANGTV/03.m3u8", "http://vcdn.cloud", "No"),
 
 ("http://cdnet-cdn-02.onsports.vn/hls/DANANGTV/03.m3u8", "http://onsports", "No"),
 
@@ -788,8 +776,6 @@ SLOW_CHANNELS = {
 ("http://1011154949.vnns.net/CDN-FPT02/DAKLAK-SD-720p/chunks.m3u8", "http://htvc.com.vn", "No"),
 ("http://1011154949.vnns.net/htvc/daklak.720p.nimble.adm.tms/chunks.m3u8", "https://htvc.com.vn", "No"),
 
-("http://123.31.36.68/live.m3u8?c=vstv372&q=high&type=tv&location=NA&pkg=pkg11.hni", "https://drt.vn", "No"),
-
 ("http://tv.vietanhtv.top/vieon/vieon.php?id=dak-lak-1", "https://vieon.vn", "Getlink"),
 
 ("http://dethich.pw/daklak/index.m3u8", "https://vieon.vn", "Getlink"),
@@ -833,8 +819,6 @@ SLOW_CHANNELS = {
 ("http://ott4.nethubtv.vn/live/binhduongtv/chunklist_2.m3u8", "http://nethubtv.vn", "No"),
 
 ("http://1011154949.vnns.net/htvc/daklak.720p.nimble.adm.tms/playlist.m3u8", "https://htvc.com.vn", "No"),
-
-("http://123.31.36.68/live.m3u8?c=vstv362&q=sd&type=tv&location=NA&pkg=pkg11.hni", "http://mytv.com.vn", "No"),
 
 ("http://tv.vietanhtv.top/vieon/vieon.php?id=dien-bien-1", "https://vieon.vn", "Getlink"),
 
@@ -1222,17 +1206,12 @@ SLOW_CHANNELS = {
 ("http://live-hq.evgcdn.net/live/285f5449d7d7d2946e0bd2d54b7e60f25a4/chunklist.m3u8", "https://mediatech.vn", "No"),
 
 ("http://vtvgoliveapp1-aws-plus-tn.vtvdigital.vn/aws-dp/hungyentv_720p/chunks.m3u8", "https://vtvgo.vn", "No"),
-("http://cmcdp3.vtvdigital.vn/hls/HUNGYENTV/03.m3u8", "http://vtvdigital.vn", "No"),
 
 ("http://liveh12.vtvprime.vn/hls/HUNGYENTV/03.m3u8", "https://vtvprime.vn", "No"),
 ("http://liveh12byt.vtvprime.vn/hls/HUNGYENTV/03.m3u8", "https://vtvprime.vn", "No"),
 ("http://liveh12vng.vtvprime.vn/hls/HUNGYENTV/03.m3u8", "https://vtvprime.vn", "No"),
 
 ("http://d3006k9ptxe2oq.cloudfront.net/aws-dp/hungyentv/live/hungyentv_720p/chunks.m3u8", "http://cloudfront.net", "No"),
-
-("http://n5uc9f51njliv.vcdn.cloud/hls/HUNGYENTV/03.m3u8", "http://vcdn.cloud", "No"),
-
-("http://67tz1gnwrvxic.cmccdn.net/hls/HUNGYENTV/03.m3u8", "http://cmccdn.net", "No"),
 
 ("http://cdnet-cdn-02.onsports.vn/hls/HUNGYENTV/03.m3u8", "http://onsports", "No"),
 
@@ -1249,9 +1228,6 @@ SLOW_CHANNELS = {
 ("http://cmcdp2.vtvdigital.vn/hls/KHANHHOATV/03.m3u8", "http://vtvdigital.vn", "No"),
 ("http://cmcdp1.vtvdigital.vn/live/khanhhoatv/chunklist_2.m3u8", "http://vtvdigital.vn", "No"),
 
-("http://n5uc9f51njliv.vcdn.cloud/hls/KHANHHOATV/03.m3u8", "http://vcdn.cloud", "No"),
-
-("http://67tz1gnwrvxic.cmccdn.net/hls/KHANHHOATV/03.m3u8", "http://cmccdn.net", "No"),
 ("http://w2d0548bvazcc.cmccdn.net/hls/KHANHHOATV/03.m3u8", "http://cmccdn.net", "No"),
 ("http://l60ce8firhs9c.cmccdn.net/live/khanhhoatv/chunklist_2.m3u8", "http://cmccdn.net", "No"),
 
@@ -1317,12 +1293,6 @@ SLOW_CHANNELS = {
 ("http://liveh12.vtvprime.vn/hls/LTV1/04.m3u8", "https://vtvprime.vn", "No"),
 ("http://liveh12byt.vtvprime.vn/hls/LTV1/04.m3u8", "https://vtvprime.vn", "No"),
 ("http://liveh12vng.vtvprime.vn/hls/LTV1/04.m3u8", "https://vtvprime.vn", "No"),
-
-("http://cmcdp3.vtvdigital.vn/hls/LTV1/04.m3u8", "http://vtvdigital.vn", "No"),
-
-("http://67tz1gnwrvxic.cmccdn.net/hls/LTV1/04.m3u8", "http://cmccdn.net", "No"),
-
-("http://n5uc9f51njliv.vcdn.cloud/hls/LTV1/04.m3u8", "http://vcdn.cloud", "No"),
 
 ("http://cdnet-cdn-02.onsports.vn/hls/LTV1/04.m3u8", "http://onsports", "No"),
 
@@ -1463,14 +1433,7 @@ SLOW_CHANNELS = {
 ("http://live.haiduongtv.vn/live/2859591eef2e92249b682db021f4247c364/chunklist.m3u8", "https://mediatech.vn", "No"),
 
 ("http://live-hq.evgcdn.net/live/2859591eef2e92249b682db021f4247c364/chunklist.m3u8", "https://mediatech.vn", "No"),
-
-("http://67tz1gnwrvxic.cmccdn.net/hls/NGHEANTV/03.m3u8", "http://cmccdn.net", "No"),
-
 ("http://liveh12.vtvprime.vn/hls/NGHEANTV/03.m3u8", "https://vtvprime.vn", "No"),
-
-("http://cmcdp3.vtvdigital.vn/hls/NGHEANTV/03.m3u8", "http://vtvdigital.vn", "No"),
-
-("http://n5uc9f51njliv.vcdn.cloud/hls/NGHEANTV/03.m3u8", "http://vcdn.cloud", "No"),
 
 ("http://cdnet-cdn-02.onsports.vn/hls/NGHEANTV/03.m3u8", "http://onsports", "No"),
 
@@ -1516,10 +1479,6 @@ SLOW_CHANNELS = {
 ("http://cdnet-cdn-03.onsports.vn/hls/NINHBINHTV/03.m3u8", "http://onsports", "No"),
 
 ("http://luuchieu.truyenhinhso.vn/media/live/D6A82F31D0034F787043EBA9/index.m3u8", "http://truyenhinhso.vn", "No"),
-
-("http://123.31.36.68/live.m3u8?c=vstv257&q=sd&type=tv&location=NA&pkg=pkg12.hni", "https://mytv.com.vn", "No"),
-
-("http://vnptvas-mytv-tl2819302-tldigital.duckdns.org/live.m3u8?c=vstv257&q=sd&type=tv&location=NA&pkg=pkg12.hni", "http://mytv.com.vn", "No"),
 
 ("http://tv.vietanhtv.top/vieon/vieon.php?id=ninh-binh-1", "https://vieon.vn", "Getlink"),
 
@@ -1646,15 +1605,10 @@ SLOW_CHANNELS = {
 
 ("http://vtvgolive-sctvdrm.vtvdigital.vn/manifest/dp-quangninh1tv/playlist_720p.m3u8", "https://vtvprime.vn", "No"),
 ("http://vtvgolive-ssaimh.vtvdigital.vn/manifest/dp-quangninh1tv/playlist_720p.m3u8", "https://vtvdigital.vn", "No"),
-("http://cmcdp3.vtvdigital.vn/hls/QUANGNINHTV/03.m3u8", "http://vtvdigital.vn", "No"),
 
 ("http://liveh12.vtvprime.vn/hls/QUANGNINHTV/03.m3u8", "https://vtvprime.vn", "No"),
 ("http://liveh12byt.vtvprime.vn/hls/QUANGNINHTV/03.m3u8", "https://vtvprime.vn", "No"),
 ("http://liveh12vng.vtvprime.vn/hls/QUANGNINHTV/03.m3u8", "https://vtvprime.vn", "No"),
-
-("http://n5uc9f51njliv.vcdn.cloud/hls/QUANGNINHTV/03.m3u8", "http://vcdn.cloud", "No"),
-
-("http://67tz1gnwrvxic.cmccdn.net/hls/QUANGNINHTV/03.m3u8", "http://cmccdn.net", "No"),
 
 ("http://cdnet-cdn-02.onsports.vn/hls/QUANGNINHTV/03.m3u8", "http://onsports", "No"),
 ("http://cdnet-cdn-03.onsports.vn/hls/QUANGNINHTV/03.m3u8", "http://onsports", "No"),
@@ -1823,10 +1777,6 @@ SLOW_CHANNELS = {
 
 ("http://streaming.thainguyentv.vn/hls/livestream.m3u8", "https://baothainguyen.vn", "No"),
 
-("http://123.31.36.68/live.m3u8?c=vstv480&q=sd&type=tv&location=NA&pkg=pkg12.hni", "https://mytv.com.vn", "No"),
-
-("http://vnptvas-mytv-tl2819302-tldigital.duckdns.org/live.m3u8?c=vstv480&q=sd&type=tv&location=NA&pkg=pkg12.hni", "http://mytv.com.vn", "No"),
-
 ("http://tv.vietanhtv.top/vieon/vieon.php?id=thai-nguyen-1", "https://vieon.vn", "Getlink"),
 
 ("http://dethich.pw/thainguyen/index.m3u8", "https://vieon.vn", "Getlink"),
@@ -1838,17 +1788,7 @@ SLOW_CHANNELS = {
   "url": [
 ("http://liveh12.vtvprime.vn/hls/THANHHOATV/03.m3u8", "https://vtvprime.vn", "No"),
 
-("http://cmcdp3.vtvdigital.vn/hls/THANHHOATV/03.m3u8", "http://vtvdigital.vn", "No"),
-
-("http://67tz1gnwrvxic.cmccdn.net/hls/THANHHOATV/03.m3u8", "http://cmccdn.net", "No"),
-
-("http://n5uc9f51njliv.vcdn.cloud/hls/THANHHOATV/03.m3u8", "http://vcdn.cloud", "No"),
-
 ("http://cdnet-cdn-02.onsports.vn/hls/THANHHOATV/03.m3u8", "http://onsports", "No"),
-
-("http://123.31.36.68/live.m3u8?c=vstv525&q=sd&type=tv&location=NA&pkg=pkg12.hni", "https://mytv.com.vn", "No"),
-
-("http://vnptvas-mytv-tl2819302-tldigital.duckdns.org/live.m3u8?c=vstv525&q=sd&type=tv&location=NA&pkg=pkg12.hni", "http://mytv.com.vn", "No"),
 
 ("http://tv.vietanhtv.top/vieon/vieon.php?id=thanh-hoa-1", "https://vieon.vn", "Getlink"),
 
@@ -2200,7 +2140,6 @@ SLOW_CHANNELS = {
 ("http://vtvgolivepre-vtv02.vtvdigital.vn/hls/vtv/live/vtv1__vtv1080p-h264/index.m3u8", "No"),
 ("http://vtvgoliveapp1-aws-plus-tn.vtvdigital.vn/aws/vtv1_1080p/chunks.m3u8", "https://vtvdigital.vn", "No"),
 ("http://vtvgolive-sctvdrm.vtvdigital.vn/manifest/vtv1/playlist-pre_1080p.m3u8", "No"),
-("http://cmcdp3.vtvdigital.vn/hls/VTV1_HD/04.m3u8", "http://vtvdigital.vn", "No"),
 ("http://vtvgolive-onevtv.vtvdigital.vn/mean/VTV1_HD/index.m3u8", "http://vtvdigital.vn", "No"),
 ("http://vtvgolive-onevtv.vtvdigital.vn/onplus/VTV1_HD/index.m3u8", "http://vtvdigital.vn", "No"),
 ("http://vtvgolive-onevtv.vtvdigital.vn/livesnv2/VTV1_HD/index.m3u8", "http://vtvdigital.vn", "No"),
@@ -2241,9 +2180,6 @@ SLOW_CHANNELS = {
 ("http://livesctvng.vtvprime.vn/Live_DASHDRM1/VTV1_HD/index.m3u8", "http://vtvdigital.vn", "No"),
 ("http://livesctvng.vtvprime.vn/vtvcabvtvgo/VTV1_HD/index.m3u8", "http://vtvprime.vn", "No"),
 
-("http://67tz1gnwrvxic.cmccdn.net/hls/VTV1_HD/04.m3u8", "http://cmccdn.net", "No"),
-
-("http://n5uc9f51njliv.vcdn.cloud/hls/VTV1_HD/04.m3u8", "http://vcdn.cloud", "No"),
 ("http://jdvjn4e6mvliv.vcdn.cloud/mean/VTV1_HD/index.m3u8", "http://vtvdigital.vn", "No"),
 ("http://jdvjn4e6mvliv.vcdn.cloud/onplus/VTV1_HD/index.m3u8", "http://vtvdigital.vn", "No"),
 ("http://jdvjn4e6mvliv.vcdn.cloud/livesnv2/VTV1_HD/index.m3u8", "http://vtvdigital.vn", "No"),
@@ -2273,7 +2209,6 @@ SLOW_CHANNELS = {
 ("http://vtvgolivepre-vtv02.vtvdigital.vn/hls/vtv/live/vtv2__vtv1080p-h264/index.m3u8", "No"),
 ("http://vtvgoliveapp1-aws-plus-tn.vtvdigital.vn/aws/vtv2_1080p/chunks.m3u8", "https://vtvdigital.vn", "No"),
 ("http://vtvgolive-sctvdrm.vtvdigital.vn/manifest/vtv2/playlist-pre_1080p.m3u8", "No"),
-("http://cmcdp3.vtvdigital.vn/hls/VTV2_HD/04.m3u8", "http://vtvdigital.vn", "No"),
 
 ("http://vtv-live-push.akamaized.net/hls/live/2029308/vtv2/vtv2-720p/chunklist.m3u8", "http://akamaized.net", "No"),
 
@@ -2284,10 +2219,6 @@ SLOW_CHANNELS = {
 ("http://liveh12.vtvprime.vn/hls/VTV2_HD/04.m3u8", "http://vtvprime.vn", "No"),
 ("http://liveh12byt.vtvprime.vn/hls/VTV2_HD/04.m3u8", "http://vtvprime.vn", "No"),
 ("http://liveh12vng.vtvprime.vn/hls/VTV2_HD/04.m3u8", "http://vtvprime.vn", "No"),
-
-("http://67tz1gnwrvxic.cmccdn.net/hls/VTV2_HD/04.m3u8", "http://cmccdn.net", "No"),
-
-("http://n5uc9f51njliv.vcdn.cloud/hls/VTV2_HD/04.m3u8", "http://vcdn.cloud", "No"),
 
 ("http://cdnet-cdn-02.onsports.vn/hls/VTV2_HD/04.m3u8", "http://onsports", "No"),
 
