@@ -2100,7 +2100,7 @@ SLOW_CHANNELS = {
  "onbibi": {
     "url": [
 ("http://cdnet-cdn-01.onsports.vn/vtvcabvtvgo/BIBI/sc-gaFEAQ/index.m3u8", "http://onsports.vn", "No"),
-
+("http://171.238.180.25:18080/263_2.m3u8?AdaptiveType=HLS","http://tv360.vn", "No"), 
 ("http://vng-live-cdn.seenow.vn/vtvcabvtvgo/BIBI/index.m3u8", "http://seenow.vn", "No"),
 
 ("http://livesct.vtvprime.vn/vtvcabvtvgo/BIBI/index.m3u8", "http://vtvprime.vn", "No"),
@@ -2149,7 +2149,7 @@ SLOW_CHANNELS = {
 ("http://vtvgolive-vtvcab.vtvdigital.vn/livesnv2/VTV1_HD/index.m3u8", "http://vtvdigital.vn", "No"),
 ("http://vtvgolive-vtvcab.vtvdigital.vn/Live_DASHDRM1/VTV1_HD/index.m3u8", "http://vtvdigital.vn", "No"),
 ("http://vtvgolive-vtvcab.vtvdigital.vn/vtvcabvtvgo/VTV1_HD/index.m3u8", "http://vtvdigital.vn", "No"),
-
+("http://vtvgolive-failover.vtvdigital.vn/hls/vtv/live/vtv1__vtv1080p-h264/index.m3u8","http://vtvdigital.vn","No"), 
 ("http://vtv-live-push.akamaized.net/hls/live/2029307/vtv1/vtv1-720p/chunklist.m3u8", "http://akamaized.net", "No"),
 
 ("http://d3006k9ptxe2oq.cloudfront.net/aws/vtv1_paid/live/vtv1_1080p/chunks.m3u8", "http://cloudfront.net", "No"),
