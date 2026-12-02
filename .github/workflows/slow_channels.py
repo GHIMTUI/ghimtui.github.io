@@ -610,6 +610,10 @@ SLOW_CHANNELS = {
  },
 "cantho1": {
   "url": [ 
+("https://115.75.187.162/live/tv/chunklist_w9439.m3u8","http://canthotv.vn","No"), 
+("https://113.161.210.169/live/tv/chunklist_w9439.m3u8","http://canthotv.vn","No"), 
+("https://115.75.187.162:8443/abr/ct1/v0/playlist.m3u8","http://canthotv.vn","No"), 
+
 ("https://tv.canthotv.vn:8443/abr/ct1/v0/playlist.m3u8","http://canthotv.vn","No"), 
 
 ("https://live.canthotv.vn/live/tv/chunklist_w573873917.m3u8", "https://canthotv.vn", "No"),
@@ -637,6 +641,10 @@ SLOW_CHANNELS = {
  },
 "cantho2": {
   "url": [ 
+("https://115.75.187.162/cs2/live.stream/chunklist_w4575.m3u8","http://canthotv.vn","No"), 
+("https://113.161.210.169/cs2/live.stream/chunklist_w4575.m3u8","http://canthotv.vn","No"), 
+("https://115.75.187.162:8443/abr/ct2/v0/playlist.m3u8","http://canthotv.vn","No"), 
+
 ("https://tv.canthotv.vn:8443/abr/ct2/v0/playlist.m3u8","http://canthotv.vn","No"), 
 
 ("https://live.canthotv.vn/cs2/live.stream/chunklist_w2034722889.m3u8", "https://canthotv.vn", "No"),
@@ -654,6 +662,10 @@ SLOW_CHANNELS = {
  },
 "cantho3": {
   "url": [ 
+("https://115.75.187.162/cs3/tv/chunklist_w6262.m3u8","http://canthotv.vn","No"), 
+("https://113.161.210.169/cs3/tv/chunklist_w6262.m3u8","http://canthotv.vn","No"), 
+("https://115.75.187.162:8443/abr/ct3/v0/playlist.m3u8","http://canthotv.vn","No"), 
+
 ("https://tv.canthotv.vn:8443/abr/ct3/v0/playlist.m3u8","http://canthotv.vn","No"), 
 ("https://live.canthotv.vn/cs3/tv/chunklist_w2101974776.m3u8", "https://canthotv.vn", "No"),
 ("https://tv.canthotv.vn/cs3/tv/chunklist_w1673355856.m3u8", "https://canthotv.vn", "No"),
@@ -2101,6 +2113,7 @@ SLOW_CHANNELS = {
     "url": [
 ("http://cdnet-cdn-01.onsports.vn/vtvcabvtvgo/BIBI/sc-gaFEAQ/index.m3u8", "http://onsports.vn", "No"),
 ("http://171.238.180.25:18080/263_2.m3u8?AdaptiveType=HLS","http://tv360.vn", "No"), 
+("http://tldigital-vtvcab-tl4941320.duckdns.org:18080/263_2.m3u8?AdaptiveType=HLS","http://duckdns.org","No"), 
 ("http://vng-live-cdn.seenow.vn/vtvcabvtvgo/BIBI/index.m3u8", "http://seenow.vn", "No"),
 
 ("http://livesct.vtvprime.vn/vtvcabvtvgo/BIBI/index.m3u8", "http://vtvprime.vn", "No"),
