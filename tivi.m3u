@@ -10,15 +10,15 @@ http://1011154949.vnns.net/CDN-FPT02/THVL2-HD-1080p/chunks.m3u8
 
 #EXTINF:-1 tvg-id="vinhlong3hd" tvg-logo="http://cdn.jsdelivr.net/gh/GHIMTUI/ghimtui.github.io@main/img/vinhlong3.png", Vĩnh Long 3
 #EXTVLCOPT:http-referer=https://vieon.vn
-https://livecdn-vthcm-bp.vieon.vn/bfb4572449cdf9c417ec0ccc4bd83e88/1798403952000/livetv/group-02/d163c8c091b5c937a0b5789d2be251b4/playlist.m3u8?c=a
+https://livecdn-vthcm-bp.vieon.vn/76ca0b944acd662f0af804e33dae53fd/1798492503000/livetv/group-02/d163c8c091b5c937a0b5789d2be251b4/playlist.m3u8?c=a
 
 #EXTINF:-1 tvg-id="vinhlong4hd" tvg-logo="http://cdn.jsdelivr.net/gh/GHIMTUI/ghimtui.github.io@main/img/vinhlong4.png", Vĩnh Long 4
 #EXTVLCOPT:http-referer=https://vieon.vn
-https://livecdn-vthcm-bp.vieon.vn/aa56d6c916ab7300b1ced928952e9edf/1798403952000/livetv/group-02/759df25e7b439639ed0c2588b776735b/playlist.m3u8?c=a
+https://livecdn-vthcm-bp.vieon.vn/ad065abbac82277c894e3d158b696bdc/1798492503000/livetv/group-02/759df25e7b439639ed0c2588b776735b/playlist.m3u8?c=a
 
 #EXTINF:-1 tvg-id="vinhlong5hd" tvg-logo="http://cdn.jsdelivr.net/gh/GHIMTUI/ghimtui.github.io@main/img/vinhlong5.png", Vĩnh Long 5
 #EXTVLCOPT:http-referer=https://vieon.vn
-https://livecdn-vthcm-bp.vieon.vn/a7dec5e00cfd69105cd4739c8ae77ff5/1798403952000/livetv/group-01/4613aed1b1174347f0c42c2296b893da/playlist.m3u8?c=a
+https://livecdn-vthcm-bp.vieon.vn/0eccd24f40a0a7af01ce5bd9cd7d663f/1798492504000/livetv/group-01/4613aed1b1174347f0c42c2296b893da/playlist.m3u8?c=a
 
 #EXTINF:-1 tvg-id="" tvg-logo="http://cdn.jsdelivr.net/gh/GHIMTUI/ghimtui.github.io@main/img/vtvprime.png",Phim Truyện Việt
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36
@@ -127,23 +127,23 @@ http://vtvgoliveapp1-aws-plus-tn.vtvdigital.vn/aws-dp/hcmtv_720p/chunks.m3u8
 
 #EXTINF:-1 tvg-id="htvcgiadinhhd" tvg-logo="http://cdn.jsdelivr.net/gh/GHIMTUI/ghimtui.github.io@main/img/giadinh.png", Gia Đình
 #EXTVLCOPT:http-referer=https://vieon.vn
-https://livecdn-vthcm-bp.vieon.vn/2f7393185162e2c19f7ea57d04ca6c58/1798403951000/livetv/group-04/eb22dc424b2b5f6dc465251ef7719271/playlist.m3u8?c=a
+https://livecdn-vthcm-bp.vieon.vn/34ff6c8cb5b831afb4375f425f7ca216/1798492502000/livetv/group-04/eb22dc424b2b5f6dc465251ef7719271/playlist.m3u8?c=a
 
 #EXTINF:-1 tvg-id="htvcphunuhd" tvg-logo="http://cdn.jsdelivr.net/gh/GHIMTUI/ghimtui.github.io@main/img/phunu.png", Phụ Nữ
 #EXTVLCOPT:http-referer=https://vieon.vn
-https://livecdn-vthcm-bp.vieon.vn/49775a351bdd17cda79b22ac99266640/1798403951000/livetv/group-04/db7cbd168f683a415f970b3ccc31e2b1/playlist.m3u8?c=a
+https://livecdn-vthcm-bp.vieon.vn/953f5a08ef8ea322f07a2fe73357019d/1798492502000/livetv/group-04/db7cbd168f683a415f970b3ccc31e2b1/playlist.m3u8?c=a
 
 #EXTINF:-1 tvg-id="htvcthuanviet" tvg-logo="http://cdn.jsdelivr.net/gh/GHIMTUI/ghimtui.github.io@main/img/thuanviet.png", Thuần Việt
 #EXTVLCOPT:http-referer=https://vieon.vn
-https://livecdn-vthcm-bp.vieon.vn/311131f875e9a3174750a20baecaa628/1798403951000/livetv/group-04/c5ca04c91149a945c74c9f62c12d78c2/playlist.m3u8?c=a
+https://livecdn-vthcm-bp.vieon.vn/b59561dfa6b226e82316d1d0b7358d8b/1798492502000/livetv/group-04/c5ca04c91149a945c74c9f62c12d78c2/playlist.m3u8?c=a
 
 #EXTINF:-1 tvg-id="htvcplushd" tvg-logo="http://cdn.jsdelivr.net/gh/GHIMTUI/ghimtui.github.io@main/img/htvcplus.png", HTVC+
 #EXTVLCOPT:http-referer=https://vieon.vn
-https://livecdn-vthcm-bp.vieon.vn/5f4e394bada3bc94f2a49cb4ba897023/1798403951000/livetv/group-04/e74fd2dce10d3e3214a67179927ae5f1/playlist.m3u8?c=a
+https://livecdn-vthcm-bp.vieon.vn/732eb21158c3bb300078e24178ed5d40/1798492502000/livetv/group-04/e74fd2dce10d3e3214a67179927ae5f1/playlist.m3u8?c=a
 
 #EXTINF:-1 tvg-id="htvcdulichhd" tvg-logo="http://cdn.jsdelivr.net/gh/GHIMTUI/ghimtui.github.io@main/img/dulich.png",Du Lịch
 #EXTVLCOPT:http-referer=https://vieon.vn
-https://livecdn-vthcm-bp.vieon.vn/6fd858948f600b7930de2a78de3a6a23/1798403952000/livetv/group-05/38c4313cc4259dc1319176800bf3ae4a/playlist.m3u8?c=a
+https://livecdn-vthcm-bp.vieon.vn/28295ca23a2d47e8061255fa89e86d27/1798492503000/livetv/group-05/38c4313cc4259dc1319176800bf3ae4a/playlist.m3u8?c=a
 
 #EXTINF:-1 tvg-id="sctv1hd" tvg-logo="http://cdn.jsdelivr.net/gh/GHIMTUI/ghimtui.github.io@main/img/sctv1.png" ,SCTV1
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36
@@ -294,7 +294,7 @@ http://zirhmaft3x2vc.cmccdn.net/live/dongnai2tv/chunklist_2.m3u8
 
 #EXTINF:-1 tvg-id="dongnai3" tvg-logo="http://cdn.jsdelivr.net/gh/GHIMTUI/ghimtui.github.io@main/img/dongnai3.png", Đồng Nai 3
 #EXTVLCOPT:http-referer=https://vieon.vn
-https://livecdn-vthcm-bp.vieon.vn/0122b63c01461bb4c77a1abe643a54c6/1798403955000/livetv/group-05/43ec53af7a809687be1a97622aec2eff/playlist.m3u8?c=a
+https://livecdn-vthcm-bp.vieon.vn/51385626828056c3320492013faff9d7/1798492506000/livetv/group-05/43ec53af7a809687be1a97622aec2eff/playlist.m3u8?c=a
 
 #EXTINF:-1 tvg-id="dongthap1" tvg-logo="http://cdn.jsdelivr.net/gh/GHIMTUI/ghimtui.github.io@main/img/dongthap1.png", Đồng Tháp 1
 #EXTVLCOPT:http-referer=https://vtvgo.vn
@@ -447,12 +447,12 @@ http://cdn.drt.vn/live/2858e0e3ef3174443ae90f26ba4a8f0643f/chunklist.m3u8
 #EXTINF:-1 tvg-id="vohm" tvg-logo="http://cdn.jsdelivr.net/gh/GHIMTUI/ghimtui.github.io@main/img/vohm.png" , Phát Thanh — VOHm
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referer=https://vieon.vn
-https://livecdn-vthcm-bp.vieon.vn/20692d19e2b68d194da5cff580c4b8ca/1798403952000/livetv/group-07/08a2d42a4fbb65d596dffc6ad77fbe15/playlist.m3u8?c=a
+https://livecdn-vthcm-bp.vieon.vn/5551469617c649b0f6c5b35cdaed261e/1798492503000/livetv/group-07/08a2d42a4fbb65d596dffc6ad77fbe15/playlist.m3u8?c=a
 
 #EXTINF:-1 tvg-id="voh1" tvg-logo="http://cdn.jsdelivr.net/gh/GHIMTUI/ghimtui.github.io@main/img/tphcm-logo.png" , Phát Thanh — TPHCM
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referer=https://vieon.vn
-https://livecdn-vthcm-bp.vieon.vn/0ae99ae2fa2e503d9518f5a5cc931a18/1798403952000/livetv/group-07/2f46beba326f40af7467e58cbbc5da18/playlist.m3u8?c=a
+https://livecdn-vthcm-bp.vieon.vn/29044c77a88f77d417e25d625d5b48f5/1798492503000/livetv/group-07/2f46beba326f40af7467e58cbbc5da18/playlist.m3u8?c=a
 
 #EXTINF:-1 tvg-id="onbibi" tvg-logo="http://cdn.jsdelivr.net/gh/GHIMTUI/ghimtui.github.io@main/img/on-bibi.png",On BiBi
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36
