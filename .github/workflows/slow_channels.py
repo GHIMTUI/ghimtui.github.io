@@ -331,13 +331,13 @@ SLOW_CHANNELS = {
 
  "vinhlong1": {
   "url": [
-("https://1011154949.vnns.net/CDN-FPT02/THVL1-HD-1080p/chunks.m3u8", "http://htvc.com.vn", "No"),
-("https://1011154949.vnns.net/htvc/thvl1hd.720p.nimble.adm.tms/chunks.m3u8", "https://htvc.com.vn", "No"),
-
 ("http://vtvgolive-ssaimh.vtvdigital.vn/manifest/dp-vinhlong1tv/playlist_720p.m3u8", "http://vtvdigital.vn", "No"),
 ("http://vtvgolive-sctvdrm.vtvdigital.vn/manifest/dp-vinhlong1tv/playlist_720p.m3u8", "https://vtvgo.vn", "No"),
 
 ("http://125hvt.ddns.net:21585/thvl1/playlist.m3u8", "https://ddns.net", "No"),
+
+("https://1011154949.vnns.net/CDN-FPT02/THVL1-HD-1080p/chunks.m3u8", "http://htvc.com.vn", "No"),
+("https://1011154949.vnns.net/htvc/thvl1hd.720p.nimble.adm.tms/chunks.m3u8", "https://htvc.com.vn", "No"),
 
 ("http://tv.vietanhtv.top/vieon/vieon.php?id=thvl1-hd", "https://vieon.vn", "Getlink"),
 
@@ -346,11 +346,10 @@ SLOW_CHANNELS = {
   "tvg_id": "vinhlong1hd",
  },
  "vinhlong2": {
-  "url": [
+  "url": [ 
+("http://tv.vietanhtv.top/vieon/vieon.php?id=thvl2-hd", "https://vieon.vn", "Getlink"),
 ("https://1011154949.vnns.net/CDN-FPT02/THVL2-HD-1080p/chunks.m3u8", "http://htvc.com.vn", "No"),
 ("https://1011154949.vnns.net/htvc/thvl2hd.720p.nimble.adm.tms/chunks.m3u8", "https://htvc.com.vn", "No"),
-
-("http://tv.vietanhtv.top/vieon/vieon.php?id=thvl2-hd", "https://vieon.vn", "Getlink"),
 
 ("http://dethich.pw/vinhlong2/index.m3u8", "http://vieon.vn", "Getlink"),
   ],
